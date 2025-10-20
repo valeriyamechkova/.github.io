@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Valeriya Mechkova — Home</title>
+  <meta name="description" content="Academic homepage for Valeriya Mechkova: research, publications, teaching, and contact." />
+  <style>
+    :root {
+      --bg: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --line: #e2e8f0;
+      --accent: #1e293b;
+      --link: #1d4ed8;
+      --chip: #f1f5f9;
+    }
+    body { margin: 0; font-family: system-ui, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+    .container { max-width: 980px; margin: 0 auto; padding: 2rem 1rem 4rem; }
+    header { display: grid; grid-template-columns: 200px 1fr; gap: 1.5rem; align-items: center; border-bottom: 1px solid var(--line); padding-bottom: 1.5rem; }
+    .avatar img { width: 100%; border-radius: 12px; }
+    h1 { margin: 0; font-size: 2.2rem; }
+    .subtitle { color: var(--muted); }
+    .affil { margin-top: .4rem; color: var(--muted); }
+    .chips { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: .75rem; }
+    .chip { background: var(--chip); border: 1px solid var(--line); border-radius: 999px; padding: .25rem .6rem; font-size: .85rem; }
+    nav { margin-top: 1rem; }
+    nav a { margin-right: .75rem; color: var(--link); text-decoration: none; }
+    nav a:hover { text-decoration: underline; }
+    main { display: grid; grid-template-columns: 1.2fr .8fr; gap: 2rem; margin-top: 2rem; }
+    section { padding-bottom: 1.25rem; border-bottom: 1px solid var(--line); }
+    section:last-child { border-bottom: 0; }
+    h2 { font-size: 1.25rem; margin-bottom: .5rem; }
+    .pub { margin: .75rem 0; }
+    .pub-title { font-weight: 600; }
+    .pub-venue { color: var(--muted); }
+    .card { border: 1px solid var(--line); border-radius: 14px; padding: 1rem; background: #fff; }
+    footer { margin-top: 2rem; font-size: .9rem; color: var(--muted); }
+    @media (max-width: 860px) {
+      header { grid-template-columns: 1fr; }
+      main { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="avatar"><img src="portrait.jpg" alt="Valeriya Mechkova portrait"></div>
+      <div>
+        <h1>Valeriya Mechkova</h1>
+        <div class="subtitle">Assistant Professor (Biträdande Universitetslektor)</div>
+        <div class="affil">Department of Political Science, University of Gothenburg</div>
+        <div class="chips">
+          <span class="chip">Democracy</span>
+          <span class="chip">Political Representation</span>
+          <span class="chip">Time-Series Analysis</span>
+          <span class="chip">Internet & Politics</span>
+        </div>
+        <nav>
+          <a href="#research">Research</a>
+          <a href="#publications">Publications</a>
+          <a href="#teaching">Teaching</a>
+          <a href="#contact">Contact</a>
+          <a href="CV_VM_Mar24.pdf">CV (PDF)</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <div>
+        <section id="research">
+          <h2>Research</h2>
+          <p>My main research interests concern democracy and political representation. I aim to understand how representation and accountability can be used to change the life of ordinary people. More recently, I have engaged with questions at the intersection between the Internet and politics.</p>
+          <p>My dissertation, <em>“Understanding the Conditions and Consequences of Women's Political Representation”</em> (2022), examined when and how women's political representation transforms politics, with a focus on outcomes such as economic growth, infant, and maternal mortality.</p>
+          <p>Currently, I am part of the project <em>Public Services in Comparative and Historical Perspective</em>. I study how women’s presence in municipal councils in early 20th-century Sweden shaped the welfare state, focusing on implementing women’s priorities. I also co-lead the <em>Digital Society Project</em>, which explores the relationship between the internet and politics, including cross-national analyses of candidates’ online behavior.</p>
+          <p>I specialize in time-series cross-sectional data analysis and have worked as a consultant for USAID, the World Bank, the Community of Democracies, and International IDEA.</p>
+        </section>
+
+        <section id="publications">
+          <h2>Selected Publications</h2>
+          <div class="pub"><div class="pub-title">Women's political representation, good governance and human development</div><div class="pub-venue">Governance, 2024</div></div>
+          <div class="pub"><div class="pub-title">Substantive Representation, Women’s Health, and Regime Type</div><div class="pub-venue">Comparative Political Studies, 2024</div></div>
+          <div class="pub"><div class="pub-title">Women’s Political Empowerment and Economic Growth</div><div class="pub-venue">World Development, 2022</div></div>
+          <div class="pub"><div class="pub-title">How much democratic backsliding?</div><div class="pub-venue">Journal of Democracy, 2017</div></div>
+        </section>
+
+        <section id="teaching">
+          <h2>Teaching</h2>
+          <ul>
+            <li>Demokrati och demokratisering (BA course, 2021–2025)</li>
+            <li>Varieties of Democracy and Democratisation (Master course, 2017–2025)</li>
+            <li>Research Design and Methods (Master course, 2020)</li>
+          </ul>
+        </section>
+      </div>
+
+      <aside>
+        <section class="card" id="contact">
+          <h2>Contact</h2>
+          <ul class="list-clean">
+            <li>Email: <a href="mailto:valeriya.mechkova@gu.se">valeriya.mechkova@gu.se</a></li>
+            <li>Google Scholar: <a href="https://scholar.google.com">Profile</a></li>
+            <li>GitHub: <a href="https://github.com/valeriyamechkova">valeriyamechkova</a></li>
+          </ul>
+        </section>
+      </aside>
+    </main>
+
+    <footer>
+      © <span id="year"></span> Valeriya Mechkova. Built with GitHub Pages.
+    </footer>
+  </div>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
